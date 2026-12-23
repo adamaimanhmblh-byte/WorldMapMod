@@ -10,6 +10,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: '8.8' }
       - run: unzip "WorldMapMod (2).zip" -d src_zip
+      - run: sed -i 's/25_000_000L/200_000_000L/' src_zip/WorldMapMod/src/main/java/wm/Builder.java
       - run: gradle build
         working-directory: src_zip/WorldMapMod
       - uses: actions/upload-artifact@v4
