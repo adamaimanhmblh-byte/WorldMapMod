@@ -9,7 +9,7 @@ jobs:
         with: { distribution: temurin, java-version: 21 }
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: '8.8' }
-      - run: unzip WorldMapMod.zip -d src_zip
+      - run: unzip "WorldMapMod (2).zip" -d src_zip
       - run: gradle build
         working-directory: src_zip/WorldMapMod
       - uses: actions/upload-artifact@v4
