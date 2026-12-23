@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "worldmapmod",
+  "version": "1.0.0",
+  "name": "World Map Builder",
+  "environment": "client",
+  "entrypoints": { "client": ["wm.WorldMapMod"] },
+  "depends": { "minecraft": "1.20.1", "fabricloader": ">=0.15.0", "fabric-api": "*" }
+}
