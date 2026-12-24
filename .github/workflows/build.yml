@@ -9,9 +9,8 @@ jobs:
         with: { distribution: temurin, java-version: 21 }
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: '8.8' }
-      - run: unzip "WorldMapMod (2).zip" -d src_zip
-      - run: sed -i 's/25_000_000L/200_000_000L/' src_zip/WorldMapMod/src/main/java/wm/Builder.java
+      - run: unzip FusionMod.zip -d src_zip
       - run: gradle build
-        working-directory: src_zip/WorldMapMod
+        working-directory: src_zip/FusionMod
       - uses: actions/upload-artifact@v4
-        with: { name: mod-jar, path: src_zip/WorldMapMod/build/libs/*.jar }
+        with: { name: mod-jar, path: src_zip/FusionMod/build/libs/*.jar }
